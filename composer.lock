@@ -7394,20 +7394,20 @@
         },
         {
             "name": "symplify/easy-coding-standard",
-            "version": "13.3.28",
+            "version": "13.4.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/ecsphp/ecs.git",
-                "reference": "ced6855dae5d666f49ed41f96add344d6e0ab938"
+                "reference": "2e0da633f20e1a13831b43dfbb61c6348576b0e5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ecsphp/ecs/zipball/ced6855dae5d666f49ed41f96add344d6e0ab938",
-                "reference": "ced6855dae5d666f49ed41f96add344d6e0ab938",
+                "url": "https://api.github.com/repos/ecsphp/ecs/zipball/2e0da633f20e1a13831b43dfbb61c6348576b0e5",
+                "reference": "2e0da633f20e1a13831b43dfbb61c6348576b0e5",
                 "shasum": ""
             },
             "require": {
-                "php": ">=7.2"
+                "php": ">=8.0"
             },
             "conflict": {
                 "friendsofphp/php-cs-fixer": "<3.95.20",
@@ -7436,10 +7436,10 @@
             ],
             "support": {
                 "issues": "https://github.com/ecsphp/ecs/issues",
-                "source": "https://github.com/ecsphp/ecs/tree/13.3.28"
+                "source": "https://github.com/ecsphp/ecs/tree/13.4.2"
             },
-            "time": "2026-12-22T15:07:40+00:00",
-            "published-time": "2026-12-22T15:07:47+00:00"
+            "time": "2026-12-31T12:18:17+00:00",
+            "published-time": "2026-12-31T12:18:27+00:00"
         }
     ],
     "aliases": [],
